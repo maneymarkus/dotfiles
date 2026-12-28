@@ -55,6 +55,7 @@ The tarball contains no Git history, so the directory is not a Git repository ye
 
 5. Set up an SSH key that has access to GitHub, either by
     - creating a new one with `./ssh.sh <email> [key_name]` and adding the public key to your GitHub account (the script prints how to copy it), or
+    - importing an existing key from stdin with `./ssh.sh -i [key_name]`, e.g. `pbpaste | ./ssh.sh -i` (the public key is derived, the key must already be added to GitHub), or
     - copying an existing key into `~/.ssh/` (and making sure it is added to GitHub)
 
 6. Run:
@@ -90,7 +91,7 @@ The tarball contains no Git history, so the directory is not a Git repository ye
 
 5. Type in your password.
 6. Decide what you want to install.
-7. If you want to create an SSH key you can run the `ssh.sh` file (or run it multiple times for multiple keys). Or reuse an existing key by copying it into the `~/.ssh` directory.
+7. If you want to create or import an SSH key you can run the `ssh.sh` file without arguments, it asks which of the two you want (or run it multiple times for multiple keys). Or import an existing key with `./ssh.sh -i [key_name]` (private key via stdin, e.g. `pbpaste | ./ssh.sh -i`), or copy it into the `~/.ssh` directory.
 8. If you want to beautify your iterm2 installation, follow [this guide on Medium](https://formulae.brew.sh/formula/zplug).
 
 

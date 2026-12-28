@@ -1,6 +1,6 @@
 #!/bin/sh
 
-DEFAULT_REMOTE="git@github.mpi-internal.com:markus-staedler/dotfiles.git"
+DEFAULT_REMOTE="git@github.com:maneymarkus/dotfiles.git"
 BRANCH="main"
 
 usage () {
